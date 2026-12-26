@@ -1,0 +1,9 @@
+{
+  "appId": "id.nurendry.kasir",
+  "appName": "Kasir Nurendry",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
